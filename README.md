@@ -1,6 +1,6 @@
 <!-- Header Banner (Typing Animation) -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Heyy!+%F0%9F%91%8B+I'm+Tarek+Nady+Selim;Information+Systems+Student+%7C+Elshorouk+Academy;Aspiring+Data+Engineer+%F0%9F%9A%80;Building+with+SQL,+Python+%26+Data+Pipelines" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&height=60&lines=Hi%2C+I'm+Tarek+Nady+Selim;Information+Systems+Student+%7C+Shorouk+Academy;Aspiring+Data+Engineer;Building+with+SQL%2C+Python+%26+Data+Pipelines" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ```yaml
 name: Tarek Nady Selim
-education: Business Information Systems @ Elshorouk Academy
+education: Business Information Systems @ Shorouk Academy
 location: Cairo, Egypt
 focus: Data Engineering | Data Analytics | Database Management
 currently_learning: [SQL, Python, Excel, MySQL]
