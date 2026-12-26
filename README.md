@@ -1,113 +1,24 @@
+<!-- Header Banner (Typing Animation) -->
 <div align="center">
-
-# Heyy! 👋 I'm Tarek Nady Selim
-
-### Information Systems Student | Aspiring Data Engineer
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=tarek-selim-data&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-Learning-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Excel-Learning-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-GitHub-F05032?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
-
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Heyy!+%F0%9F%91%8B+I'm+Tarek+Nady+Selim;Information+Systems+Student+%7C+Elshorouk+Academy;Aspiring+Data+Engineer+%F0%9F%9A%80;Building+with+SQL,+Python+%26+Data+Pipelines" alt="Typing SVG" />
 </div>
 
----
-
-## 🚀 About Me
-
-- 🎓 Information Systems Student at Shorouk Academy.
-- 💻 Interested in Data Engineering and Data Analytics.
-- 📚 Currently learning SQL and Python.
-- 🗄️ Exploring databases and data management.
-- ⚙️ Interested in building data pipelines and working with large datasets.
-- 📂 Sharing my learning journey and practical projects on GitHub.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,mysql,git,github&theme=dark"/>
-</p>
-
-### Exploring Next
-
-<p>
-  <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tarek-selim-data&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/tarek-selim-data?tab=followers">
+    <img src="https://img.shields.io/github/followers/tarek-selim-data?label=Followers&style=for-the-badge&color=2ea44f" alt="Followers" />
+  </a>
 </p>
 
 ---
 
-## ⭐ My Learning & Projects
+### 🧠 About Me
 
-I'm building my skills through hands-on practice and small projects.
-
-- SQL Queries & Database Fundamentals
-- Python Programming Exercises
-- Excel Data Analysis
-- Database Projects
-
-More projects coming soon!
-
----
-
-## ⚡ GitHub Streaks & Stats 📊
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tarek-selim-data&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=tarek-selim-data&theme=github-dark-blue&hide_border=true"/>
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tarek-selim-data&layout=compact&theme=github_dark&hide_border=true"/>
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tarek-selim-data&theme=github-compact&hide_border=true&area=true"/>
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/tarek-selim-data">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="YOUR_LINKEDIN_URL">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Learning by doing. Growing step by step.
-
-**Thanks for visiting my profile! 🚀**
-
-</div>
+```yaml
+name: Tarek Nady Selim
+education: Business Information Systems @ Elshorouk Academy
+location: Cairo, Egypt
+focus: Data Engineering | Data Analytics | Database Management
+currently_learning: [SQL, Python, Excel, MySQL]
+exploring_next: [Apache Airflow, AWS, Power BI, Pandas]
+goal: Building scalable data pipelines & turning raw data into insights
