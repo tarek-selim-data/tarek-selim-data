@@ -86,7 +86,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tarek-selim-data&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" width="95%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tarek-selim-data&theme=tokyonight" alt="Profile Details & Contribution Graph" width="95%" />
 </div>
 
 <br/>
